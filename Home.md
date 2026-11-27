@@ -16,3 +16,10 @@ The platform supports four distinct user roles—Visitor, Student, Teacher, and 
 • Backend: Python + Django.
 • Frontend: Django Templates + Tailwind CSS.
 • Database: SQLite (development) / PostgreSQL (production).
+
+# 5. Core Apps and Modules
+
+Task Management Module
+• Teacher Workflow: Professors can create and assign exercises, tasks, or assessments for students using a dedicated form.
+• Student Workflow: Students receive these assignments, with the ability to submit their work by attaching files and writing direct observations within the system.
+
